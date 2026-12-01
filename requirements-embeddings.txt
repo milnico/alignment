@@ -1,0 +1,12 @@
+# Extra dependencies needed ONLY to regenerate the LLM/VLM embeddings from
+# scratch (generate_embeddings_*.py). Requires a CUDA GPU and will download the
+# model checkpoints from the Hugging Face Hub on first run. Not needed to
+# reproduce the figures/tables, which run from the bundled .npy files.
+#
+# Install on top of requirements.txt:  pip install -r requirements-embeddings.txt
+torch>=2.1
+transformers>=4.40
+accelerate>=0.26
+bitsandbytes>=0.43      # 4-bit loading for unsloth/llama-3-8b-instruct-bnb-4bit
+sentencepiece
+safetensors

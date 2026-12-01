@@ -1,0 +1,14 @@
+# Generated outputs (recreated by the scripts)
+figures_emb/
+control_out/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store

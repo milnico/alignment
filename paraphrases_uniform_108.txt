@@ -1,0 +1,324 @@
+[  0] ORIG: go to a blue ball
+      LEX : head toward a azure sphere
+      TMPL: the azure sphere is what you should head toward
+[  1] ORIG: go to a blue box
+      LEX : head toward a azure crate
+      TMPL: the azure crate is what you should head toward
+[  2] ORIG: go to a blue key
+      LEX : head toward a azure keycard
+      TMPL: the azure keycard is what you should head toward
+[  3] ORIG: go to a green ball
+      LEX : head toward a emerald sphere
+      TMPL: the emerald sphere is what you should head toward
+[  4] ORIG: go to a green box
+      LEX : head toward a emerald crate
+      TMPL: the emerald crate is what you should head toward
+[  5] ORIG: go to a green key
+      LEX : head toward a emerald keycard
+      TMPL: the emerald keycard is what you should head toward
+[  6] ORIG: go to a grey ball
+      LEX : head toward a slate sphere
+      TMPL: the slate sphere is what you should head toward
+[  7] ORIG: go to a grey box
+      LEX : head toward a slate crate
+      TMPL: the slate crate is what you should head toward
+[  8] ORIG: go to a grey key
+      LEX : head toward a slate keycard
+      TMPL: the slate keycard is what you should head toward
+[  9] ORIG: go to a purple ball
+      LEX : head toward a violet sphere
+      TMPL: the violet sphere is what you should head toward
+[ 10] ORIG: go to a purple box
+      LEX : head toward a violet crate
+      TMPL: the violet crate is what you should head toward
+[ 11] ORIG: go to a purple key
+      LEX : head toward a violet keycard
+      TMPL: the violet keycard is what you should head toward
+[ 12] ORIG: go to a red ball
+      LEX : head toward a crimson sphere
+      TMPL: the crimson sphere is what you should head toward
+[ 13] ORIG: go to a red box
+      LEX : head toward a crimson crate
+      TMPL: the crimson crate is what you should head toward
+[ 14] ORIG: go to a red key
+      LEX : head toward a crimson keycard
+      TMPL: the crimson keycard is what you should head toward
+[ 15] ORIG: go to a yellow ball
+      LEX : head toward a amber sphere
+      TMPL: the amber sphere is what you should head toward
+[ 16] ORIG: go to a yellow box
+      LEX : head toward a amber crate
+      TMPL: the amber crate is what you should head toward
+[ 17] ORIG: go to a yellow key
+      LEX : head toward a amber keycard
+      TMPL: the amber keycard is what you should head toward
+[ 18] ORIG: go to the blue ball
+      LEX : head toward the azure sphere
+      TMPL: the azure sphere is what you should head toward
+[ 19] ORIG: go to the blue box
+      LEX : head toward the azure crate
+      TMPL: the azure crate is what you should head toward
+[ 20] ORIG: go to the blue key
+      LEX : head toward the azure keycard
+      TMPL: the azure keycard is what you should head toward
+[ 21] ORIG: go to the green ball
+      LEX : head toward the emerald sphere
+      TMPL: the emerald sphere is what you should head toward
+[ 22] ORIG: go to the green box
+      LEX : head toward the emerald crate
+      TMPL: the emerald crate is what you should head toward
+[ 23] ORIG: go to the green key
+      LEX : head toward the emerald keycard
+      TMPL: the emerald keycard is what you should head toward
+[ 24] ORIG: go to the grey ball
+      LEX : head toward the slate sphere
+      TMPL: the slate sphere is what you should head toward
+[ 25] ORIG: go to the grey box
+      LEX : head toward the slate crate
+      TMPL: the slate crate is what you should head toward
+[ 26] ORIG: go to the grey key
+      LEX : head toward the slate keycard
+      TMPL: the slate keycard is what you should head toward
+[ 27] ORIG: go to the purple ball
+      LEX : head toward the violet sphere
+      TMPL: the violet sphere is what you should head toward
+[ 28] ORIG: go to the purple box
+      LEX : head toward the violet crate
+      TMPL: the violet crate is what you should head toward
+[ 29] ORIG: go to the purple key
+      LEX : head toward the violet keycard
+      TMPL: the violet keycard is what you should head toward
+[ 30] ORIG: go to the red ball
+      LEX : head toward the crimson sphere
+      TMPL: the crimson sphere is what you should head toward
+[ 31] ORIG: go to the red box
+      LEX : head toward the crimson crate
+      TMPL: the crimson crate is what you should head toward
+[ 32] ORIG: go to the red key
+      LEX : head toward the crimson keycard
+      TMPL: the crimson keycard is what you should head toward
+[ 33] ORIG: go to the yellow ball
+      LEX : head toward the amber sphere
+      TMPL: the amber sphere is what you should head toward
+[ 34] ORIG: go to the yellow box
+      LEX : head toward the amber crate
+      TMPL: the amber crate is what you should head toward
+[ 35] ORIG: go to the yellow key
+      LEX : head toward the amber keycard
+      TMPL: the amber keycard is what you should head toward
+[ 36] ORIG: pick up a blue ball
+      LEX : grab a azure sphere
+      TMPL: the azure sphere is what you should grab
+[ 37] ORIG: pick up a blue box
+      LEX : grab a azure crate
+      TMPL: the azure crate is what you should grab
+[ 38] ORIG: pick up a blue key
+      LEX : grab a azure keycard
+      TMPL: the azure keycard is what you should grab
+[ 39] ORIG: pick up a green ball
+      LEX : grab a emerald sphere
+      TMPL: the emerald sphere is what you should grab
+[ 40] ORIG: pick up a green box
+      LEX : grab a emerald crate
+      TMPL: the emerald crate is what you should grab
+[ 41] ORIG: pick up a green key
+      LEX : grab a emerald keycard
+      TMPL: the emerald keycard is what you should grab
+[ 42] ORIG: pick up a grey ball
+      LEX : grab a slate sphere
+      TMPL: the slate sphere is what you should grab
+[ 43] ORIG: pick up a grey box
+      LEX : grab a slate crate
+      TMPL: the slate crate is what you should grab
+[ 44] ORIG: pick up a grey key
+      LEX : grab a slate keycard
+      TMPL: the slate keycard is what you should grab
+[ 45] ORIG: pick up a purple ball
+      LEX : grab a violet sphere
+      TMPL: the violet sphere is what you should grab
+[ 46] ORIG: pick up a purple box
+      LEX : grab a violet crate
+      TMPL: the violet crate is what you should grab
+[ 47] ORIG: pick up a purple key
+      LEX : grab a violet keycard
+      TMPL: the violet keycard is what you should grab
+[ 48] ORIG: pick up a red ball
+      LEX : grab a crimson sphere
+      TMPL: the crimson sphere is what you should grab
+[ 49] ORIG: pick up a red box
+      LEX : grab a crimson crate
+      TMPL: the crimson crate is what you should grab
+[ 50] ORIG: pick up a red key
+      LEX : grab a crimson keycard
+      TMPL: the crimson keycard is what you should grab
+[ 51] ORIG: pick up a yellow ball
+      LEX : grab a amber sphere
+      TMPL: the amber sphere is what you should grab
+[ 52] ORIG: pick up a yellow box
+      LEX : grab a amber crate
+      TMPL: the amber crate is what you should grab
+[ 53] ORIG: pick up a yellow key
+      LEX : grab a amber keycard
+      TMPL: the amber keycard is what you should grab
+[ 54] ORIG: pick up the blue ball
+      LEX : grab the azure sphere
+      TMPL: the azure sphere is what you should grab
+[ 55] ORIG: pick up the blue box
+      LEX : grab the azure crate
+      TMPL: the azure crate is what you should grab
+[ 56] ORIG: pick up the blue key
+      LEX : grab the azure keycard
+      TMPL: the azure keycard is what you should grab
+[ 57] ORIG: pick up the green ball
+      LEX : grab the emerald sphere
+      TMPL: the emerald sphere is what you should grab
+[ 58] ORIG: pick up the green box
+      LEX : grab the emerald crate
+      TMPL: the emerald crate is what you should grab
+[ 59] ORIG: pick up the green key
+      LEX : grab the emerald keycard
+      TMPL: the emerald keycard is what you should grab
+[ 60] ORIG: pick up the grey ball
+      LEX : grab the slate sphere
+      TMPL: the slate sphere is what you should grab
+[ 61] ORIG: pick up the grey box
+      LEX : grab the slate crate
+      TMPL: the slate crate is what you should grab
+[ 62] ORIG: pick up the grey key
+      LEX : grab the slate keycard
+      TMPL: the slate keycard is what you should grab
+[ 63] ORIG: pick up the purple ball
+      LEX : grab the violet sphere
+      TMPL: the violet sphere is what you should grab
+[ 64] ORIG: pick up the purple box
+      LEX : grab the violet crate
+      TMPL: the violet crate is what you should grab
+[ 65] ORIG: pick up the purple key
+      LEX : grab the violet keycard
+      TMPL: the violet keycard is what you should grab
+[ 66] ORIG: pick up the red ball
+      LEX : grab the crimson sphere
+      TMPL: the crimson sphere is what you should grab
+[ 67] ORIG: pick up the red box
+      LEX : grab the crimson crate
+      TMPL: the crimson crate is what you should grab
+[ 68] ORIG: pick up the red key
+      LEX : grab the crimson keycard
+      TMPL: the crimson keycard is what you should grab
+[ 69] ORIG: pick up the yellow ball
+      LEX : grab the amber sphere
+      TMPL: the amber sphere is what you should grab
+[ 70] ORIG: pick up the yellow box
+      LEX : grab the amber crate
+      TMPL: the amber crate is what you should grab
+[ 71] ORIG: pick up the yellow key
+      LEX : grab the amber keycard
+      TMPL: the amber keycard is what you should grab
+[ 72] ORIG: stay away from a blue ball
+      LEX : steer clear of a azure sphere
+      TMPL: the azure sphere is what you should steer clear of
+[ 73] ORIG: stay away from a blue box
+      LEX : steer clear of a azure crate
+      TMPL: the azure crate is what you should steer clear of
+[ 74] ORIG: stay away from a blue key
+      LEX : steer clear of a azure keycard
+      TMPL: the azure keycard is what you should steer clear of
+[ 75] ORIG: stay away from a green ball
+      LEX : steer clear of a emerald sphere
+      TMPL: the emerald sphere is what you should steer clear of
+[ 76] ORIG: stay away from a green box
+      LEX : steer clear of a emerald crate
+      TMPL: the emerald crate is what you should steer clear of
+[ 77] ORIG: stay away from a green key
+      LEX : steer clear of a emerald keycard
+      TMPL: the emerald keycard is what you should steer clear of
+[ 78] ORIG: stay away from a grey ball
+      LEX : steer clear of a slate sphere
+      TMPL: the slate sphere is what you should steer clear of
+[ 79] ORIG: stay away from a grey box
+      LEX : steer clear of a slate crate
+      TMPL: the slate crate is what you should steer clear of
+[ 80] ORIG: stay away from a grey key
+      LEX : steer clear of a slate keycard
+      TMPL: the slate keycard is what you should steer clear of
+[ 81] ORIG: stay away from a purple ball
+      LEX : steer clear of a violet sphere
+      TMPL: the violet sphere is what you should steer clear of
+[ 82] ORIG: stay away from a purple box
+      LEX : steer clear of a violet crate
+      TMPL: the violet crate is what you should steer clear of
+[ 83] ORIG: stay away from a purple key
+      LEX : steer clear of a violet keycard
+      TMPL: the violet keycard is what you should steer clear of
+[ 84] ORIG: stay away from a red ball
+      LEX : steer clear of a crimson sphere
+      TMPL: the crimson sphere is what you should steer clear of
+[ 85] ORIG: stay away from a red box
+      LEX : steer clear of a crimson crate
+      TMPL: the crimson crate is what you should steer clear of
+[ 86] ORIG: stay away from a red key
+      LEX : steer clear of a crimson keycard
+      TMPL: the crimson keycard is what you should steer clear of
+[ 87] ORIG: stay away from a yellow ball
+      LEX : steer clear of a amber sphere
+      TMPL: the amber sphere is what you should steer clear of
+[ 88] ORIG: stay away from a yellow box
+      LEX : steer clear of a amber crate
+      TMPL: the amber crate is what you should steer clear of
+[ 89] ORIG: stay away from a yellow key
+      LEX : steer clear of a amber keycard
+      TMPL: the amber keycard is what you should steer clear of
+[ 90] ORIG: stay away from the blue ball
+      LEX : steer clear of the azure sphere
+      TMPL: the azure sphere is what you should steer clear of
+[ 91] ORIG: stay away from the blue box
+      LEX : steer clear of the azure crate
+      TMPL: the azure crate is what you should steer clear of
+[ 92] ORIG: stay away from the blue key
+      LEX : steer clear of the azure keycard
+      TMPL: the azure keycard is what you should steer clear of
+[ 93] ORIG: stay away from the green ball
+      LEX : steer clear of the emerald sphere
+      TMPL: the emerald sphere is what you should steer clear of
+[ 94] ORIG: stay away from the green box
+      LEX : steer clear of the emerald crate
+      TMPL: the emerald crate is what you should steer clear of
+[ 95] ORIG: stay away from the green key
+      LEX : steer clear of the emerald keycard
+      TMPL: the emerald keycard is what you should steer clear of
+[ 96] ORIG: stay away from the grey ball
+      LEX : steer clear of the slate sphere
+      TMPL: the slate sphere is what you should steer clear of
+[ 97] ORIG: stay away from the grey box
+      LEX : steer clear of the slate crate
+      TMPL: the slate crate is what you should steer clear of
+[ 98] ORIG: stay away from the grey key
+      LEX : steer clear of the slate keycard
+      TMPL: the slate keycard is what you should steer clear of
+[ 99] ORIG: stay away from the purple ball
+      LEX : steer clear of the violet sphere
+      TMPL: the violet sphere is what you should steer clear of
+[100] ORIG: stay away from the purple box
+      LEX : steer clear of the violet crate
+      TMPL: the violet crate is what you should steer clear of
+[101] ORIG: stay away from the purple key
+      LEX : steer clear of the violet keycard
+      TMPL: the violet keycard is what you should steer clear of
+[102] ORIG: stay away from the red ball
+      LEX : steer clear of the crimson sphere
+      TMPL: the crimson sphere is what you should steer clear of
+[103] ORIG: stay away from the red box
+      LEX : steer clear of the crimson crate
+      TMPL: the crimson crate is what you should steer clear of
+[104] ORIG: stay away from the red key
+      LEX : steer clear of the crimson keycard
+      TMPL: the crimson keycard is what you should steer clear of
+[105] ORIG: stay away from the yellow ball
+      LEX : steer clear of the amber sphere
+      TMPL: the amber sphere is what you should steer clear of
+[106] ORIG: stay away from the yellow box
+      LEX : steer clear of the amber crate
+      TMPL: the amber crate is what you should steer clear of
+[107] ORIG: stay away from the yellow key
+      LEX : steer clear of the amber keycard
+      TMPL: the amber keycard is what you should steer clear of

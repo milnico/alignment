@@ -1,0 +1,324 @@
+[  0] ORIG : go to a blue ball
+      PARA1: head toward the azure sphere
+      PARA2: your goal is to approach the azure sphere
+[  1] ORIG : go to a blue box
+      PARA1: the azure crate should be approached
+      PARA2: walk over to the azure crate
+[  2] ORIG : go to a blue key
+      PARA1: walk over to the azure keycard, that is the objective
+      PARA2: the azure keycard should be approached
+[  3] ORIG : go to a green ball
+      PARA1: the emerald sphere is what you should make your way to
+      PARA2: head toward the emerald sphere, that is the objective
+[  4] ORIG : go to a green box
+      PARA1: make sure to head toward the emerald crate
+      PARA2: the emerald crate is what you should approach
+[  5] ORIG : go to a green key
+      PARA1: it is the emerald keycard that must be approached
+      PARA2: make sure to walk over to the emerald keycard
+[  6] ORIG : go to a grey ball
+      PARA1: what you should walk over to is the slate sphere
+      PARA2: it is the slate sphere that must be approached
+[  7] ORIG : go to a grey box
+      PARA1: your goal is to make your way to the slate crate
+      PARA2: what you should head toward is the slate crate
+[  8] ORIG : go to a grey key
+      PARA1: head toward the slate keycard
+      PARA2: your goal is to approach the slate keycard
+[  9] ORIG : go to a purple ball
+      PARA1: the violet sphere should be approached
+      PARA2: walk over to the violet sphere
+[ 10] ORIG : go to a purple box
+      PARA1: walk over to the violet crate, that is the objective
+      PARA2: the violet crate should be approached
+[ 11] ORIG : go to a purple key
+      PARA1: the violet keycard is what you should make your way to
+      PARA2: head toward the violet keycard, that is the objective
+[ 12] ORIG : go to a red ball
+      PARA1: make sure to head toward the crimson sphere
+      PARA2: the crimson sphere is what you should approach
+[ 13] ORIG : go to a red box
+      PARA1: it is the crimson crate that must be approached
+      PARA2: make sure to walk over to the crimson crate
+[ 14] ORIG : go to a red key
+      PARA1: what you should walk over to is the crimson keycard
+      PARA2: it is the crimson keycard that must be approached
+[ 15] ORIG : go to a yellow ball
+      PARA1: your goal is to make your way to the amber sphere
+      PARA2: what you should head toward is the amber sphere
+[ 16] ORIG : go to a yellow box
+      PARA1: head toward the amber crate
+      PARA2: your goal is to approach the amber crate
+[ 17] ORIG : go to a yellow key
+      PARA1: the amber keycard should be approached
+      PARA2: walk over to the amber keycard
+[ 18] ORIG : go to the blue ball
+      PARA1: walk over to the azure sphere, that is the objective
+      PARA2: the azure sphere should be approached
+[ 19] ORIG : go to the blue box
+      PARA1: the azure crate is what you should make your way to
+      PARA2: head toward the azure crate, that is the objective
+[ 20] ORIG : go to the blue key
+      PARA1: make sure to head toward the azure keycard
+      PARA2: the azure keycard is what you should approach
+[ 21] ORIG : go to the green ball
+      PARA1: it is the emerald sphere that must be approached
+      PARA2: make sure to walk over to the emerald sphere
+[ 22] ORIG : go to the green box
+      PARA1: what you should walk over to is the emerald crate
+      PARA2: it is the emerald crate that must be approached
+[ 23] ORIG : go to the green key
+      PARA1: your goal is to make your way to the emerald keycard
+      PARA2: what you should head toward is the emerald keycard
+[ 24] ORIG : go to the grey ball
+      PARA1: head toward the slate sphere
+      PARA2: your goal is to approach the slate sphere
+[ 25] ORIG : go to the grey box
+      PARA1: the slate crate should be approached
+      PARA2: walk over to the slate crate
+[ 26] ORIG : go to the grey key
+      PARA1: walk over to the slate keycard, that is the objective
+      PARA2: the slate keycard should be approached
+[ 27] ORIG : go to the purple ball
+      PARA1: the violet sphere is what you should make your way to
+      PARA2: head toward the violet sphere, that is the objective
+[ 28] ORIG : go to the purple box
+      PARA1: make sure to head toward the violet crate
+      PARA2: the violet crate is what you should approach
+[ 29] ORIG : go to the purple key
+      PARA1: it is the violet keycard that must be approached
+      PARA2: make sure to walk over to the violet keycard
+[ 30] ORIG : go to the red ball
+      PARA1: what you should walk over to is the crimson sphere
+      PARA2: it is the crimson sphere that must be approached
+[ 31] ORIG : go to the red box
+      PARA1: your goal is to make your way to the crimson crate
+      PARA2: what you should head toward is the crimson crate
+[ 32] ORIG : go to the red key
+      PARA1: head toward the crimson keycard
+      PARA2: your goal is to approach the crimson keycard
+[ 33] ORIG : go to the yellow ball
+      PARA1: the amber sphere should be approached
+      PARA2: walk over to the amber sphere
+[ 34] ORIG : go to the yellow box
+      PARA1: walk over to the amber crate, that is the objective
+      PARA2: the amber crate should be approached
+[ 35] ORIG : go to the yellow key
+      PARA1: the amber keycard is what you should make your way to
+      PARA2: head toward the amber keycard, that is the objective
+[ 36] ORIG : pick up a blue ball
+      PARA1: make sure to grab the azure sphere
+      PARA2: the azure sphere is what you should pick up
+[ 37] ORIG : pick up a blue box
+      PARA1: it is the azure crate that must be retrieved
+      PARA2: make sure to collect the azure crate
+[ 38] ORIG : pick up a blue key
+      PARA1: what you should collect is the azure keycard
+      PARA2: it is the azure keycard that must be retrieved
+[ 39] ORIG : pick up a green ball
+      PARA1: your goal is to retrieve the emerald sphere
+      PARA2: what you should grab is the emerald sphere
+[ 40] ORIG : pick up a green box
+      PARA1: grab the emerald crate
+      PARA2: your goal is to pick up the emerald crate
+[ 41] ORIG : pick up a green key
+      PARA1: the emerald keycard should be retrieved
+      PARA2: collect the emerald keycard
+[ 42] ORIG : pick up a grey ball
+      PARA1: collect the slate sphere, that is the objective
+      PARA2: the slate sphere should be retrieved
+[ 43] ORIG : pick up a grey box
+      PARA1: the slate crate is what you should retrieve
+      PARA2: grab the slate crate, that is the objective
+[ 44] ORIG : pick up a grey key
+      PARA1: make sure to grab the slate keycard
+      PARA2: the slate keycard is what you should pick up
+[ 45] ORIG : pick up a purple ball
+      PARA1: it is the violet sphere that must be retrieved
+      PARA2: make sure to collect the violet sphere
+[ 46] ORIG : pick up a purple box
+      PARA1: what you should collect is the violet crate
+      PARA2: it is the violet crate that must be retrieved
+[ 47] ORIG : pick up a purple key
+      PARA1: your goal is to retrieve the violet keycard
+      PARA2: what you should grab is the violet keycard
+[ 48] ORIG : pick up a red ball
+      PARA1: grab the crimson sphere
+      PARA2: your goal is to pick up the crimson sphere
+[ 49] ORIG : pick up a red box
+      PARA1: the crimson crate should be retrieved
+      PARA2: collect the crimson crate
+[ 50] ORIG : pick up a red key
+      PARA1: collect the crimson keycard, that is the objective
+      PARA2: the crimson keycard should be retrieved
+[ 51] ORIG : pick up a yellow ball
+      PARA1: the amber sphere is what you should retrieve
+      PARA2: grab the amber sphere, that is the objective
+[ 52] ORIG : pick up a yellow box
+      PARA1: make sure to grab the amber crate
+      PARA2: the amber crate is what you should pick up
+[ 53] ORIG : pick up a yellow key
+      PARA1: it is the amber keycard that must be retrieved
+      PARA2: make sure to collect the amber keycard
+[ 54] ORIG : pick up the blue ball
+      PARA1: what you should collect is the azure sphere
+      PARA2: it is the azure sphere that must be retrieved
+[ 55] ORIG : pick up the blue box
+      PARA1: your goal is to retrieve the azure crate
+      PARA2: what you should grab is the azure crate
+[ 56] ORIG : pick up the blue key
+      PARA1: grab the azure keycard
+      PARA2: your goal is to pick up the azure keycard
+[ 57] ORIG : pick up the green ball
+      PARA1: the emerald sphere should be retrieved
+      PARA2: collect the emerald sphere
+[ 58] ORIG : pick up the green box
+      PARA1: collect the emerald crate, that is the objective
+      PARA2: the emerald crate should be retrieved
+[ 59] ORIG : pick up the green key
+      PARA1: the emerald keycard is what you should retrieve
+      PARA2: grab the emerald keycard, that is the objective
+[ 60] ORIG : pick up the grey ball
+      PARA1: make sure to grab the slate sphere
+      PARA2: the slate sphere is what you should pick up
+[ 61] ORIG : pick up the grey box
+      PARA1: it is the slate crate that must be retrieved
+      PARA2: make sure to collect the slate crate
+[ 62] ORIG : pick up the grey key
+      PARA1: what you should collect is the slate keycard
+      PARA2: it is the slate keycard that must be retrieved
+[ 63] ORIG : pick up the purple ball
+      PARA1: your goal is to retrieve the violet sphere
+      PARA2: what you should grab is the violet sphere
+[ 64] ORIG : pick up the purple box
+      PARA1: grab the violet crate
+      PARA2: your goal is to pick up the violet crate
+[ 65] ORIG : pick up the purple key
+      PARA1: the violet keycard should be retrieved
+      PARA2: collect the violet keycard
+[ 66] ORIG : pick up the red ball
+      PARA1: collect the crimson sphere, that is the objective
+      PARA2: the crimson sphere should be retrieved
+[ 67] ORIG : pick up the red box
+      PARA1: the crimson crate is what you should retrieve
+      PARA2: grab the crimson crate, that is the objective
+[ 68] ORIG : pick up the red key
+      PARA1: make sure to grab the crimson keycard
+      PARA2: the crimson keycard is what you should pick up
+[ 69] ORIG : pick up the yellow ball
+      PARA1: it is the amber sphere that must be retrieved
+      PARA2: make sure to collect the amber sphere
+[ 70] ORIG : pick up the yellow box
+      PARA1: what you should collect is the amber crate
+      PARA2: it is the amber crate that must be retrieved
+[ 71] ORIG : pick up the yellow key
+      PARA1: your goal is to retrieve the amber keycard
+      PARA2: what you should grab is the amber keycard
+[ 72] ORIG : stay away from a blue ball
+      PARA1: avoid the azure sphere
+      PARA2: your goal is to keep away from the azure sphere
+[ 73] ORIG : stay away from a blue box
+      PARA1: the azure crate should be avoided
+      PARA2: steer clear of the azure crate
+[ 74] ORIG : stay away from a blue key
+      PARA1: steer clear of the azure keycard, that is the objective
+      PARA2: the azure keycard should be avoided
+[ 75] ORIG : stay away from a green ball
+      PARA1: the emerald sphere is what you should stay clear of
+      PARA2: avoid the emerald sphere, that is the objective
+[ 76] ORIG : stay away from a green box
+      PARA1: make sure to avoid the emerald crate
+      PARA2: the emerald crate is what you should keep away from
+[ 77] ORIG : stay away from a green key
+      PARA1: it is the emerald keycard that must be avoided
+      PARA2: make sure to steer clear of the emerald keycard
+[ 78] ORIG : stay away from a grey ball
+      PARA1: what you should steer clear of is the slate sphere
+      PARA2: it is the slate sphere that must be avoided
+[ 79] ORIG : stay away from a grey box
+      PARA1: your goal is to stay clear of the slate crate
+      PARA2: what you should avoid is the slate crate
+[ 80] ORIG : stay away from a grey key
+      PARA1: avoid the slate keycard
+      PARA2: your goal is to keep away from the slate keycard
+[ 81] ORIG : stay away from a purple ball
+      PARA1: the violet sphere should be avoided
+      PARA2: steer clear of the violet sphere
+[ 82] ORIG : stay away from a purple box
+      PARA1: steer clear of the violet crate, that is the objective
+      PARA2: the violet crate should be avoided
+[ 83] ORIG : stay away from a purple key
+      PARA1: the violet keycard is what you should stay clear of
+      PARA2: avoid the violet keycard, that is the objective
+[ 84] ORIG : stay away from a red ball
+      PARA1: make sure to avoid the crimson sphere
+      PARA2: the crimson sphere is what you should keep away from
+[ 85] ORIG : stay away from a red box
+      PARA1: it is the crimson crate that must be avoided
+      PARA2: make sure to steer clear of the crimson crate
+[ 86] ORIG : stay away from a red key
+      PARA1: what you should steer clear of is the crimson keycard
+      PARA2: it is the crimson keycard that must be avoided
+[ 87] ORIG : stay away from a yellow ball
+      PARA1: your goal is to stay clear of the amber sphere
+      PARA2: what you should avoid is the amber sphere
+[ 88] ORIG : stay away from a yellow box
+      PARA1: avoid the amber crate
+      PARA2: your goal is to keep away from the amber crate
+[ 89] ORIG : stay away from a yellow key
+      PARA1: the amber keycard should be avoided
+      PARA2: steer clear of the amber keycard
+[ 90] ORIG : stay away from the blue ball
+      PARA1: steer clear of the azure sphere, that is the objective
+      PARA2: the azure sphere should be avoided
+[ 91] ORIG : stay away from the blue box
+      PARA1: the azure crate is what you should stay clear of
+      PARA2: avoid the azure crate, that is the objective
+[ 92] ORIG : stay away from the blue key
+      PARA1: make sure to avoid the azure keycard
+      PARA2: the azure keycard is what you should keep away from
+[ 93] ORIG : stay away from the green ball
+      PARA1: it is the emerald sphere that must be avoided
+      PARA2: make sure to steer clear of the emerald sphere
+[ 94] ORIG : stay away from the green box
+      PARA1: what you should steer clear of is the emerald crate
+      PARA2: it is the emerald crate that must be avoided
+[ 95] ORIG : stay away from the green key
+      PARA1: your goal is to stay clear of the emerald keycard
+      PARA2: what you should avoid is the emerald keycard
+[ 96] ORIG : stay away from the grey ball
+      PARA1: avoid the slate sphere
+      PARA2: your goal is to keep away from the slate sphere
+[ 97] ORIG : stay away from the grey box
+      PARA1: the slate crate should be avoided
+      PARA2: steer clear of the slate crate
+[ 98] ORIG : stay away from the grey key
+      PARA1: steer clear of the slate keycard, that is the objective
+      PARA2: the slate keycard should be avoided
+[ 99] ORIG : stay away from the purple ball
+      PARA1: the violet sphere is what you should stay clear of
+      PARA2: avoid the violet sphere, that is the objective
+[100] ORIG : stay away from the purple box
+      PARA1: make sure to avoid the violet crate
+      PARA2: the violet crate is what you should keep away from
+[101] ORIG : stay away from the purple key
+      PARA1: it is the violet keycard that must be avoided
+      PARA2: make sure to steer clear of the violet keycard
+[102] ORIG : stay away from the red ball
+      PARA1: what you should steer clear of is the crimson sphere
+      PARA2: it is the crimson sphere that must be avoided
+[103] ORIG : stay away from the red box
+      PARA1: your goal is to stay clear of the crimson crate
+      PARA2: what you should avoid is the crimson crate
+[104] ORIG : stay away from the red key
+      PARA1: avoid the crimson keycard
+      PARA2: your goal is to keep away from the crimson keycard
+[105] ORIG : stay away from the yellow ball
+      PARA1: the amber sphere should be avoided
+      PARA2: steer clear of the amber sphere
+[106] ORIG : stay away from the yellow box
+      PARA1: steer clear of the amber crate, that is the objective
+      PARA2: the amber crate should be avoided
+[107] ORIG : stay away from the yellow key
+      PARA1: the amber keycard is what you should stay clear of
+      PARA2: avoid the amber keycard, that is the objective
