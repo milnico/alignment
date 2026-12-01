@@ -177,11 +177,6 @@ is outside the scope of this analysis repository.
   near-identical vectors, creating nearest-neighbor ties. Keep the ALM
   embeddings in their native float32 (as the scripts do); casting to float64 can
   drift P@k by ≈0.05.
-- **108 vs 216.** The main instruction set is the factorial design
-  verb(3) × object(3) × color(6) × determiner(2) = **108**. The 216-instruction
-  superset (`Missions_Extended.npy`) additionally instantiates the surface
-  synonyms of each action (`go to`/`move towards`; `stay away from`/`escape
-  from`/`avoid`) and is used only by the verb-synonym control.
 - **Determinism.** The RANDOM baseline is seeded (`np.random.default_rng(0)`),
   so results are reproducible run to run.
 
